@@ -1,0 +1,11 @@
+[
+    {"name": "Headphones","price": "500 $","image": "../images/headphone.png"},
+    { "name": "T-Shirt", "price": "350 $", "image": "https://www.joinusonline.net/pub/media/catalog/product/cache/c9a86b5d6ed7765664725105f8d84377/t/s/tshirt_black.jpg" },
+    { "name": "Watch", "price": "1200 $", "image": "https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-flagship-classic-l4-974-3-22-7-57277a-thumbnail.png?w=512" },
+    { "name": "Sneakers", "price": "900 $", "image": "https://down-br.img.susercontent.com/file/sg-11134201-820n7-mnfrzdvgzua0de@resize_w1200_nl" },
+    { "name": "Sunglasses", "price": "400 $", "image": "https://static.vecteezy.com/system/resources/thumbnails/057/920/494/small/stylish-black-sunglasses-with-a-modern-design-on-a-white-background-photo.jpeg" },
+    { "name": "Bag", "price": "650 $", "image": "https://cdn.reebonzkorea.co.kr/uploads/product/202609/50675205/representative_v8uoa_138417_120260904-20849-8t9g9b.jpg?RS=500x500&AR=0&SF=jpg&RF=23" },
+    { "name": "Cap", "price": "250 $", "image": "https://fd092815c1c961567e05-9155e3b572840505dcab875c24394e8f.ssl.cf5.rackcdn.com/detailsbig/CPFC123_Black-cap.jpg" },
+    { "name": "Jacket", "price": "1100 $", "image": "https://img.ojtlnsa.com/uploader/2253879500fdf180fbdab879a61248c862262b7a.jpg?x-oss-process=image/resize,w_1000,m_mfit/format,webp" },
+    { "name": "Perfume", "price": "800 $", "image": "https://cdn.shopify.com/s/files/1/0806/6049/6728/files/1_07726ed7-6f07-4705-9df9-0f601b600ced.png?v=1775740108" }
+]
