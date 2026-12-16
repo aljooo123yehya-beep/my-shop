@@ -48,8 +48,9 @@ body{
     .page .header .continer .sidbar h1{
         font-size: 15px;
     }
-    .page .header .continer .sidbar i{
-        font-size: 15px;
+    .page .header .continer .sidbar button{
+        width: 15px;
+        height:15px;
     }
 }
 .add-minace{
