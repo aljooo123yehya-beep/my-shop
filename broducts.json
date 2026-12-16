@@ -1,5 +1,5 @@
 [
-    {"name": "Headphones","price": "500 $","image": "../images/headphone.png"},
+    {"name": "Headphones","price": "500 $","image": "images/headphone.png"},
     { "name": "T-Shirt", "price": "350 $", "image": "https://www.joinusonline.net/pub/media/catalog/product/cache/c9a86b5d6ed7765664725105f8d84377/t/s/tshirt_black.jpg" },
     { "name": "Watch", "price": "1200 $", "image": "https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-flagship-classic-l4-974-3-22-7-57277a-thumbnail.png?w=512" },
     { "name": "Sneakers", "price": "900 $", "image": "https://down-br.img.susercontent.com/file/sg-11134201-820n7-mnfrzdvgzua0de@resize_w1200_nl" },
