@@ -10,7 +10,7 @@ let myHeader=document.querySelector(".header");
 let myButtonremove=document.querySelectorAll(".button-bin");
 let myBinExit=document.querySelector(".exit");
 async function getRequest(){
-    let myRequestDate= await fetch("../broducts.json");
+    let myRequestDate= await fetch("broducts.json");
     let myDate= await myRequestDate.json();
     addProduct(myDate)
 }
